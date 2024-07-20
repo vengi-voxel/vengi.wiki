@@ -1,3 +1,7 @@
+[[images/voxedit-07_2024.png]]
+
+[[images/voxedit-02_2023.png]]
+
 [[images/dwarf-in-editor.jpeg]]
 
 [[images/dwarf.jpeg]]
